@@ -532,3 +532,10 @@ html[data-p=nfcore] .spot-grid { margin-top: 18px; }
 .iron-video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid var(--ln);border-radius:18px;background:#000}
 .iron-video-frame figcaption{padding:12px 6px 0;color:var(--mu);text-align:center;font-size:13px}
 @media(max-width:640px){.iron-video-section .iron-video-frame{margin-top:24px}.iron-video-frame video{border-radius:12px}}
+
+/* Cabeçalho: logo do Iron Fit Core alinhado no desktop e no celular (24/12/2026).
+   A regra .brand das marcas de integração (chip com borda e altura de 40px) não vale aqui. */
+.nav .brand{display:flex;align-items:center;flex:none;height:100%;gap:0;padding:0;border:0;border-radius:0;background:none}
+.nav .brand img{display:block;height:44px;width:auto;max-width:none}
+.trial-note strong{color:var(--tx)}
+@media(max-width:700px){.nav .brand img{height:38px}.nav .wrap{gap:12px}}
