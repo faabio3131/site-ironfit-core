@@ -153,7 +153,7 @@
     '</div>' +
     '<div id="fmchat-body"></div>' +
     '<div id="fmchat-foot">' +
-      '<input id="fmchat-input" type="text" placeholder="Digite sua mensagem..." autocomplete="off" />' +
+      '<input id="fmchat-input" type="text" aria-label="Mensagem" placeholder="Digite sua mensagem..." autocomplete="off" />' +
       '<button id="fmchat-send" aria-label="Enviar"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="#fff" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button>' +
     '</div>';
   document.body.appendChild(panel);
