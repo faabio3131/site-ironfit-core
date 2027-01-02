@@ -87,8 +87,8 @@ h3{font-size:20px;letter-spacing:-.02em;font-weight:600;line-height:1.25}
 .wbody{display:grid;grid-template-columns:168px 1fr}.side{border-right:1px solid var(--ln);padding:14px 10px;font-size:13px;color:var(--mu)}
 .side div{padding:8px 10px;border-radius:9px;margin-bottom:2px}.side div:first-child{background:rgba(255,255,255,.06);color:var(--tx);font-weight:600}
 .wmain,.eco{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
-.wc{border:1px solid var(--ln);border-radius:12px;padding:14px;background:rgba(0,0,0,.25)}.wc h5{font:600 13.5px var(--fd);margin-bottom:5px;display:flex;gap:8px;align-items:center;color:var(--tx)}.wc p{font-size:12.5px;color:var(--mu);line-height:1.5}
-.wc.ai{border-color:rgba(var(--argb),.4);background:rgba(var(--argb),.07)}.wc.ai h5{color:var(--a2)}.wc.ai svg{width:15px;height:15px}
+.wc{border:1px solid var(--ln);border-radius:12px;padding:14px;background:rgba(0,0,0,.25)}.wc .wc-heading{font:600 13.5px var(--fd);margin-bottom:5px;display:flex;gap:8px;align-items:center;color:var(--tx)}.wc p{font-size:12.5px;color:var(--mu);line-height:1.5}
+.wc.ai{border-color:rgba(var(--argb),.4);background:rgba(var(--argb),.07)}.wc.ai .wc-heading{color:var(--a2)}.wc.ai svg{width:15px;height:15px}
 .core{grid-column:1/-1;border:1px solid rgba(var(--argb),.35);background:rgba(var(--argb),.07);border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font:600 14px var(--fd)}
 .core small{font:500 12px var(--fb);color:var(--mu)}.core svg{color:var(--a2)}
 
@@ -105,7 +105,7 @@ h3{font-size:20px;letter-spacing:-.02em;font-weight:600;line-height:1.25}
 .flow b{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--a);margin-bottom:10px}.flow span{font-weight:600;font-size:16px;line-height:1.35}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.split.flip>:first-child{order:2}
 .split ul li{display:flex;gap:12px;margin-top:14px;color:var(--mu);font-size:16px}.split ul svg{color:var(--a);margin-top:3px}
-.panel{background:var(--s1);border:1px solid var(--ln);border-radius:22px;padding:24px}.panel h4{font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:16px}
+.panel{background:var(--s1);border:1px solid var(--ln);border-radius:22px;padding:24px}.panel :is(h4,.panel-heading){font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:16px}
 .steps{display:flex;flex-direction:column;gap:8px}.steps div{display:flex;align-items:center;gap:14px;background:var(--s2);border:1px solid var(--ln);border-radius:12px;padding:11px 16px;font-weight:600}.steps div i{width:26px;height:26px;border-radius:50%;border:1px solid var(--ln);color:var(--a);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;flex:none}
 .qs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}.qs div{padding:18px 20px;border:1px solid var(--ln);border-radius:16px;background:var(--s1);font-size:15.5px;font-weight:500;line-height:1.45}.qs div::first-letter{color:var(--a)}
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.chips span{padding:10px 20px;border-radius:999px;border:1px solid var(--ln);background:var(--s1);font-weight:600;font-size:15px}.center .chips{justify-content:center}
@@ -126,7 +126,7 @@ h3{font-size:20px;letter-spacing:-.02em;font-weight:600;line-height:1.25}
 
 /* rodapé */
 .foot{background:var(--bg);border-top:1px solid var(--ln);color:var(--mu);padding:68px 0 28px}
-.foot .g{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:32px}.foot h6{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:16px}.foot li{font-size:14.5px;margin-bottom:11px}.foot li a:hover{color:var(--tx)}
+.foot .g{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:32px}.foot :is(h6,.footer-heading){font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:16px}.foot li{font-size:14.5px;margin-bottom:11px}.foot li a:hover{color:var(--tx)}
 .foot p{font-size:14.5px;line-height:1.65;color:var(--mu);margin-top:14px}
 .foot .fb{margin-top:44px;padding-top:22px;border-top:1px solid var(--ln);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
 
@@ -251,7 +251,7 @@ h3.gh{margin-top:44px;font:700 12px var(--fb);letter-spacing:.16em;text-transfor
  .ii-ban{margin-top:10px;padding:11px 18px}.ii-ban b{font-size:14px;margin-bottom:2px}.ii-ban p{font-size:12.5px;line-height:1.5}
 }
 
-.wc,.win,.float,.hero .win *{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}.wc p,.side div{color:#B4BAC3}.wc h5{color:#fff}
+.wc,.win,.float,.hero .win *{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}.wc p,.side div{color:#B4BAC3}.wc .wc-heading{color:#fff}
 
 .nfl{margin:40px auto 0;display:flex;flex-direction:column;align-items:center;text-align:center}.nfl img{width:min(440px,78vw);height:auto;display:block}
 .nfw{font:800 clamp(40px,7vw,64px)/1 var(--fd);letter-spacing:-.01em;margin-top:-8px}.nfw span{background:linear-gradient(#fff,#9C9AAA);-webkit-background-clip:text;background-clip:text;color:transparent}.nfw em{font-style:normal;margin-left:.12em;background:linear-gradient(90deg,#A878FF,#7C5CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -539,3 +539,44 @@ html[data-p=nfcore] .spot-grid { margin-top: 18px; }
 .nav .brand img{display:block;height:44px;width:auto;max-width:none}
 .trial-note strong{color:var(--tx)}
 @media(max-width:700px){.nav .brand img{height:38px}.nav .wrap{gap:12px}}
+
+/* IRON UX: maintain branding and ensure mobile navigation and commercial actions remain usable. */
+html[data-p=iron-fit]{--dim:#9298A1}
+html[data-p=iron-fit] :focus-visible{outline:2px solid var(--a);outline-offset:3px}
+html[data-p=iron-fit] .burger{width:44px;height:44px}
+html[data-p=iron-fit] .foot .g{grid-template-columns:1.5fr 1fr 1fr}
+html[data-p=iron-fit] .foot .g>div>a{display:flex;align-items:center;min-height:44px;width:fit-content}
+html[data-p=iron-fit] .foot .footer-heading{font-family:var(--fb)}
+html[data-p=iron-fit] .ph img{height:100%;object-fit:cover}
+html[data-p=iron-fit] #fmchat-btn svg{fill:#04140b}
+html[data-p=iron-fit] #fmchat-head,html[data-p=iron-fit] #fmchat-close{color:#04140b}
+html[data-p=iron-fit] #fmchat-send svg path{fill:#04140b}
+html[data-p=iron-fit] #fmchat-input:focus-visible{outline:2px solid #166534;outline-offset:0}
+html[data-p=iron-fit] #fmchat-close,html[data-p=iron-fit] #fmchat-send{min-width:44px;min-height:44px}
+@media(max-width:700px){
+  html[data-p=iron-fit] .foot .g{grid-template-columns:1fr}
+  html[data-p=iron-fit] .phero{padding:26px 0 36px}
+  html[data-p=iron-fit] .phero h1{font-size:clamp(29px,7.5vw,36px);line-height:1.08}
+  html[data-p=iron-fit] .phero .lead{font-size:15px;line-height:1.55}
+  html[data-p=iron-fit] .pg{gap:32px}
+  html[data-p=iron-fit] .pg>*,html[data-p=iron-fit] .wmain>*{min-width:0}
+  html[data-p=iron-fit] .eb{max-width:100%;border-radius:16px}
+  html[data-p=iron-fit] .eb i{flex:none}
+  html[data-p=iron-fit] .sn .btn{min-height:44px}
+  html[data-p=iron-fit] #fmchat-invite{display:none}
+  html[data-p=iron-fit] #fmchat-btn{width:48px;height:48px;right:12px;bottom:12px}
+  html[data-p=iron-fit] #fmchat-panel{right:12px;bottom:72px;width:calc(100vw - 24px);max-width:340px;max-height:calc(100dvh - 84px)}
+  html[data-p=iron-fit] #fmchat-input{min-width:0;font-size:16px}
+  html[data-p=iron-fit] .foot{padding-bottom:76px}
+}
+@media(max-width:640px){
+  html[data-p=iron-fit] .ii-top{grid-template-columns:minmax(0,1fr)}
+  html[data-p=iron-fit] .ii-disc{width:min(290px,100%);min-width:0}
+  html[data-p=iron-fit] .ii-wm{font-size:clamp(16px,5vw,21px)}
+  html[data-p=iron-fit] .ii-in{min-width:0;padding-inline:6px}
+}
+@media(min-width:701px) and (max-width:1020px){
+  html[data-p=iron-fit] .sn ul{display:none}
+  html[data-p=iron-fit] .sn .btn{min-height:44px}
+}
+@media(min-width:1021px){html[data-p=iron-fit] .sn ul{scrollbar-width:thin;scrollbar-color:var(--dim) transparent}html[data-p=iron-fit] .sn ul::-webkit-scrollbar{display:block;height:4px}}
